@@ -62,8 +62,8 @@ As soon as Claude or Codex is open, a small figure appears at the top right. Cli
 - **Source:** show only Claude, only Codex or all of them.
 - **Limits:** the ring is the 5-hour limit, “7d” the 7-day limit. The button next to it opens or quits the app.
 - **Bell and speaker** turn notifications and sound on or off.
-- **Quiet time** silences everything for an hour or until tomorrow.
-- **+ Task** starts a new task, the gear opens the settings.
+- **Quiet time** silences everything for an hour or until tomorrow. With two automations in Shortcuts, Rally also goes quiet by itself while a Focus is on. The page “Notifications” shows how.
+- **+ Task** starts a new task, the bag takes you to your figures and the shop, the gear opens the settings.
 
 ## Giving tasks
 
@@ -79,13 +79,19 @@ In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press
 
 ## Your figures
 
-The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures”, “Shop” and “Achievements”.
+The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures & Shop” and “Achievements”.
 
 <img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
 
+### Winter missions
+
+From December to February, eight missions wait under “Achievements”, with cookies, winter hats and a snowman as a new figure. The shop has winter clothes to match. Whatever you get is yours to keep after winter.
+
+<img src="bilder/11-en.png" width="600" alt="The Achievements page with eight winter missions and their rewards">
+
 ### On the desktop
 
-Turn on **Figure on the desktop** under “Figures”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
+Turn on **Figure on the desktop** under “Figures & Shop”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
 
 - **Click:** pet it.
 - **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too.

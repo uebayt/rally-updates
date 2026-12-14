@@ -62,8 +62,8 @@ Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur.
 - **Quelle:** Wähle, ob du nur Claude, nur Codex oder alle sehen willst.
 - **Limits:** Der Ring zeigt das 5-Stunden-Limit, „7 T“ das 7-Tage-Limit. Der Knopf daneben öffnet oder beendet das Programm.
 - **Glocke und Lautsprecher** schalten Mitteilungen und Ton ein oder aus.
-- **Nicht stören** hält für eine Stunde oder bis morgen alles still.
-- **+ Auftrag** startet eine neue Aufgabe, das Zahnrad öffnet die Einstellungen.
+- **Nicht stören** hält für eine Stunde oder bis morgen alles still. Mit zwei Automationen in Kurzbefehle wird Rally auch von selbst still, wenn am Mac ein Fokus an ist. Die Anleitung steht auf der Seite „Mitteilungen“.
+- **+ Auftrag** startet eine neue Aufgabe, die Tasche führt zu deinen Figuren und in den Laden, das Zahnrad öffnet die Einstellungen.
 
 ## Aufträge geben
 
@@ -79,13 +79,19 @@ Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib ein
 
 ## Deine Figuren
 
-Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren“, „Laden“ und „Erfolge“.
+Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren & Laden“ und „Erfolge“.
 
 <img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
 
+### Winter-Missionen
+
+Von Dezember bis Februar warten unter „Erfolge“ acht Missionen mit Keksen, Winterhüten und einem Schneemann als neuer Figur. Im Laden gibt es dazu Wintersachen. Was du hast, behältst du auch nach dem Winter.
+
+<img src="bilder/11-de.png" width="600" alt="Die Seite Erfolge mit acht Winter-Missionen und ihren Belohnungen">
+
 ### Auf dem Schreibtisch
 
-Schalte unter „Figuren“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
+Schalte unter „Figuren & Laden“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
 
 - **Klick:** streicheln.
 - **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort.
