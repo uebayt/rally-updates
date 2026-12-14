@@ -71,15 +71,18 @@ Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib ein
 
 <img src="bilder/10-de.png" width="600" alt="Die Seite Aufträge mit einem neuen Auftrag, einer fertigen Antwort und einem wiederkehrenden Auftrag">
 
+- **Neues Projekt:** Bei „Projekt“ legst du gleich einen neuen Ordner an oder wählst einen anderen.
 - **Später:** Ist dein Limit voll, startet der Auftrag, sobald es wieder frei ist.
 - **Wiederholen:** zum Beispiel jeden Montag um 9 Uhr. Rally muss dafür laufen.
 - **Antworten:** Hat Claude eine Frage, antwortest du gleich darunter.
 - **Darf:** Du bestimmst, ob der Agent Dateien im Projekt ändern oder sich nur umsehen darf.
-- **Freigaben:** Auf Wunsch fragt Claude Code im Menü um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen. Neue Aufträge stehen dann von Anfang an auf „Vorher fragen“.
+- **Freigaben:** Auf Wunsch fragt Claude Code im Menü und über die Figur auf dem Schreibtisch um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen. Neue Aufträge stehen dann von Anfang an auf „Vorher fragen“.
+
+**⌃⌥W** bringt dich zum Chat, der auf dich wartet. Wartet keiner, öffnet es den zuletzt fertigen oder den laufenden.
 
 ## Deine Figuren
 
-Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren & Laden“ und „Erfolge“.
+Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Mit jeder Aufgabe, die mindestens 30 Sekunden dauert, kommt sie dem nächsten Level näher, wird ein Stück größer und lernt Tricks, zum Beispiel einen Salto. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren & Laden“ und „Erfolge“.
 
 <img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
 
@@ -91,6 +94,8 @@ Von Dezember bis Februar warten unter „Erfolge“ acht Missionen mit Keksen, W
 
 Auf Wunsch schneit es auf deinem Schreibtisch, hinter den Fenstern. Sind mehrere Figuren da, bewerfen sie sich mit Schneebällen. Den Schalter findest du unter den Missionen.
 
+Zu Silvester gibt es ab 18 Uhr Feuerwerk hinter den Fenstern und einen Hut für deine Figur.
+
 <img src="bilder/11-de.png" width="600" alt="Die Seite Erfolge mit Adventskalender, acht Winter-Missionen und ihren Belohnungen">
 
 ### Auf dem Schreibtisch
@@ -98,14 +103,17 @@ Auf Wunsch schneit es auf deinem Schreibtisch, hinter den Fenstern. Sind mehrere
 Schalte unter „Figuren & Laden“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
 
 - **Klick:** streicheln.
-- **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort.
+- **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort. Ein zweiter Doppelklick oder ein Klick daneben schließt sie.
 - **Datei auf sie ziehen:** Schreib dazu, was damit passieren soll.
-- **Mit gedrückter Maus:** hochheben, herumtragen und schütteln.
-- **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Ist etwas fertig, hüpft sie und sagt es dir in einer Sprechblase. Ein Klick darauf öffnet den Chat. Arbeiten zwei gleichzeitig, spielen sie Ball. Töne und Klettern kannst du ausschalten.
+- **Mit gedrückter Maus:** hochheben, herumtragen, schütteln und werfen.
+- **Beim Arbeiten:** Über ihrem Kopf steht, wie weit die Aufgabe ist, zum Beispiel „3/7“.
+- **Erlauben oder Ablehnen:** Hast du Freigaben eingeschaltet, zeigt sie dir die Frage von Claude gleich in der Sprechblase.
+- **Limits:** Sie sagt Bescheid, wenn ein Limit knapp wird und wenn es wieder frei ist.
+- **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Ist etwas fertig, hüpft sie und sagt es dir in einer Sprechblase. Ein Klick darauf öffnet den Chat. Arbeiten zwei gleichzeitig, spielen sie Ball. Haben zwei nichts zu tun, besuchen sie sich. Töne und Klettern kannst du ausschalten.
 
 ## Gut zu wissen
 
-- **Updates:** Rally meldet neue Versionen selbst. Nachsehen kannst du auf der Seite „Updates“.
+- **Updates:** Rally meldet neue Versionen selbst, auch über die Figur auf dem Schreibtisch. Nachsehen kannst du auf der Seite „Updates“.
 - **Widgets:** Rechtsklick auf den Schreibtisch → „Widgets bearbeiten“ → „Rally“.
 - **Kein Symbol zu sehen?** Öffne Claude oder Codex. Öffnest du Rally noch einmal, erscheint das Fenster.
 - **Etwas klappt nicht?** Unter „Allgemein → Problem melden“ sammelt Rally technische Angaben ohne Chats und Projektnamen.

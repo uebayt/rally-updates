@@ -71,15 +71,18 @@ In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press
 
 <img src="bilder/10-en.png" width="600" alt="The Tasks page with a new task, a finished answer and a repeating task">
 
+- **New project:** under “Project” you can create a new folder right away or pick another one.
 - **Later:** if your limit is used up, the task starts as soon as it is free again.
 - **Repeat:** every Monday at 9, for example. Rally has to be running for this.
 - **Reply:** if Claude has a question, answer it right below.
 - **Allowed to:** you decide whether the agent may change files in the project or only look around.
-- **Approvals:** if you like, Claude Code asks for permission in the menu. You see the whole command and click Allow or Deny. New tasks then start out set to “Ask first”.
+- **Approvals:** if you like, Claude Code asks for permission in the menu and through the figure on the desktop. You see the whole command and click Allow or Deny. New tasks then start out set to “Ask first”.
+
+**⌃⌥W** takes you to the chat that is waiting for you. If none is, it opens the one that finished last or the one that is running.
 
 ## Your figures
 
-The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures & Shop” and “Achievements”.
+The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. Every task that takes at least 30 seconds brings it closer to the next level; it grows a little and learns tricks such as a somersault. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures & Shop” and “Achievements”.
 
 <img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
 
@@ -91,6 +94,8 @@ From December to February, eight missions wait under “Achievements”, with co
 
 If you like, it snows on your desktop, behind your windows. If there are several figures, they throw snowballs at each other. The switch is below the missions.
 
+On New Year’s Eve there are fireworks behind your windows from 6 pm, and a hat for your figure.
+
 <img src="bilder/11-en.png" width="600" alt="The Achievements page with the Advent calendar, eight winter missions and their rewards">
 
 ### On the desktop
@@ -98,14 +103,17 @@ If you like, it snows on your desktop, behind your windows. If there are several
 Turn on **Figure on the desktop** under “Figures & Shop”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
 
 - **Click:** pet it.
-- **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too.
+- **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too. Double-click again or click elsewhere to close it.
 - **Drop a file on it:** add what should happen with it.
-- **Hold the mouse button:** lift it, carry it around and shake it.
-- **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When something is done, it hops and tells you in a speech bubble. Click the bubble to open the chat. When two are working, they play ball. You can turn off sounds and climbing.
+- **Hold the mouse button:** lift it, carry it around, shake it and throw it.
+- **While working:** a sign above its head shows how far the task is, “3/7” for example.
+- **Allow or Deny:** if approvals are on, it shows Claude’s question right in its speech bubble.
+- **Limits:** it tells you when a limit is running low and when it is free again.
+- **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When something is done, it hops and tells you in a speech bubble. Click the bubble to open the chat. When two are working, they play ball. When two have nothing to do, they visit each other. You can turn off sounds and climbing.
 
 ## Good to know
 
-- **Updates:** Rally tells you about new versions. You can also check on the “Updates” page.
+- **Updates:** Rally tells you about new versions, also through the figure on the desktop. You can also check on the “Updates” page.
 - **Widgets:** right-click the desktop → “Edit Widgets” → “Rally”.
 - **No icon?** Open Claude or Codex. Opening Rally a second time shows its window.
 - **Something not working?** “General → Report a problem” collects technical details without chats or project names.
