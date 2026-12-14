@@ -50,6 +50,15 @@ Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur.
 
 <img src="bilder/6-de.png" width="600" alt="Die Figur in der Menüleiste: arbeitet, Aufgabenliste mit Ring, wartet auf dich, fertig, zwei Agenten spielen Ball">
 
+## Das Menü
+
+<img src="bilder/7-de.png" width="520" alt="Das aufgeklappte Menü mit zwei Agenten, Limits und Knöpfen">
+
+- **Oben** siehst du, wer gerade arbeitet und wie weit er ist. Orange heißt: Der Agent wartet auf dich.
+- **Quelle:** Wähle, ob du nur Claude, nur Codex oder alle sehen willst.
+- **Limits:** Der Ring zeigt das 5-Stunden-Limit, „7 T“ das 7-Tage-Limit. Der Knopf daneben öffnet oder beendet das Programm.
+- **Glocke und Lautsprecher** schalten Mitteilungen und Ton ein oder aus.
+
 ## Gut zu wissen
 
 - **Updates:** Rally meldet neue Versionen selbst. Nachsehen kannst du unter „Allgemein → Nach Updates suchen“.

@@ -50,6 +50,15 @@ As soon as Claude or Codex is open, a small figure appears at the top right. Cli
 
 <img src="bilder/6-en.png" width="600" alt="The figure in the menu bar: working, task list with ring, waiting for you, done, two agents tossing a ball">
 
+## The menu
+
+<img src="bilder/7-en.png" width="520" alt="The opened menu with two agents, limits and buttons">
+
+- **At the top** you see who is working and how far along they are. Orange means the agent is waiting for you.
+- **Source:** show only Claude, only Codex or all of them.
+- **Limits:** the ring is the 5-hour limit, “7d” the 7-day limit. The button next to it opens or quits the app.
+- **Bell and speaker** turn notifications and sound on or off.
+
 ## Good to know
 
 - **Updates:** Rally tells you about new versions. You can also check under “General → Check for updates”.
