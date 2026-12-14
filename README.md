@@ -44,7 +44,11 @@ Rally fragt, welche Programme du verwendest, und erklärt den Rest. Für die Lim
 
 <img src="bilder/5-de.png" width="420" alt="Einrichtung von Rally mit Claude Code, Codex und Ollama">
 
-Rally erscheint oben in der Menüleiste, sobald Claude oder Codex geöffnet ist.
+## So sieht Rally in der Menüleiste aus
+
+Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur. Ein Klick darauf öffnet das Menü.
+
+<img src="bilder/6-de.png" width="600" alt="Die Figur in der Menüleiste: arbeitet, Aufgabenliste mit Ring, wartet auf dich, fertig, zwei Agenten spielen Ball">
 
 ## Gut zu wissen
 

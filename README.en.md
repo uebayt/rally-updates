@@ -44,7 +44,11 @@ Rally asks which apps you use and explains the rest. For Claude’s limits, clic
 
 <img src="bilder/5-en.png" width="420" alt="Rally setup with Claude Code, Codex and Ollama">
 
-Rally appears in the menu bar as soon as Claude or Codex is open.
+## What Rally looks like in the menu bar
+
+As soon as Claude or Codex is open, a small figure appears at the top right. Click it to open the menu.
+
+<img src="bilder/6-en.png" width="600" alt="The figure in the menu bar: working, task list with ring, waiting for you, done, two agents tossing a ball">
 
 ## Good to know
 
