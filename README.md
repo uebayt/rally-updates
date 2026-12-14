@@ -102,6 +102,7 @@ Zu Silvester gibt es ab 18 Uhr Feuerwerk hinter den Fenstern und einen Hut für 
 
 Schalte unter „Figuren & Laden“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
 
+- **Eine Figur pro Projekt:** Arbeiten mehrere Agenten, bekommt jedes Projekt seine eigene Figur mit dem Projektnamen. Claude und Codex teilen sich eine, wenn das Projekt gleich heißt. Unter „Figuren & Laden“ gibst du jedem Projekt seine eigene Gestalt.
 - **Klick:** streicheln.
 - **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort. Ein zweiter Doppelklick oder ein Klick daneben schließt sie.
 - **Datei auf sie ziehen:** Schreib dazu, was damit passieren soll.

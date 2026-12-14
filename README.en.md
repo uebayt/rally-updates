@@ -102,6 +102,7 @@ On New Year’s Eve there are fireworks behind your windows from 6 pm, and a hat
 
 Turn on **Figure on the desktop** under “Figures & Shop”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
 
+- **One figure per project:** when several agents are working, every project gets its own figure with the project’s name. Claude and Codex share one if the project has the same name. Under “Figures & Shop” you can give every project its own look.
 - **Click:** pet it.
 - **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too. Double-click again or click elsewhere to close it.
 - **Drop a file on it:** add what should happen with it.
