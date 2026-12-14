@@ -2,7 +2,9 @@
 
 [Deutsch](README.md) · **English**
 
-Menu bar app for the Mac: shows what Claude Code, Codex and Ollama models are doing, including usage limits.
+Menu bar app for the Mac: shows what Claude Code, Codex and Ollama models are doing, including usage limits. You can hand tasks straight to your figure on the desktop.
+
+<img src="bilder/9-en.png" width="640" alt="A cat with sunglasses on the desktop, its speech bubble shows Claude’s answer. Next to it a duck and a robot play ball">
 
 **[⬇ Download Rally](../../releases/latest)**
 
@@ -54,27 +56,46 @@ As soon as Claude or Codex is open, a small figure appears at the top right. Cli
 
 <img src="bilder/7-en.png" width="520" alt="The opened menu with three agents, a result, limits and buttons">
 
-<sub>The picture already shows the next version. Anything marked ✨ arrives with it.</sub>
-
 - **At the top** you see who is working and how far along they are. Orange means the agent is waiting for you.
-- ✨ **Several agents** share one tile, and their figures toss a ball to each other in it.
-- ✨ **Green** is the result: what a finished agent did and how long it took. Click it to open the chat.
+- **Several agents** share one tile, and their figures toss a ball to each other in it.
+- **Green** is the result: what a finished agent did and how long it took. Click it to open the chat.
 - **Source:** show only Claude, only Codex or all of them.
 - **Limits:** the ring is the 5-hour limit, “7d” the 7-day limit. The button next to it opens or quits the app.
 - **Bell and speaker** turn notifications and sound on or off.
-- ✨ **Quiet time** silences everything for an hour or until tomorrow.
+- **Quiet time** silences everything for an hour or until tomorrow.
+- **+ Task** starts a new task, the gear opens the settings.
 
-## Your figures ✨
+## Giving tasks
 
-The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures”.
+In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press Return. Claude or Codex gets going in the project you picked.
 
-<img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, and the cat working, waiting, playing and sleeping">
+<img src="bilder/10-en.png" width="600" alt="The Tasks page with a new task, a finished answer and a repeating task">
 
-<sub>The figures arrive with the next version. Rally tells you as soon as it is out.</sub>
+- **Later:** if your limit is used up, the task starts as soon as it is free again.
+- **Repeat:** every Monday at 9, for example. Rally has to be running for this.
+- **Reply:** if Claude has a question, answer it right below.
+- **Allowed to:** you decide whether the agent may change files in the project or only look around.
+- **Approvals:** if you like, Claude Code asks for permission in the menu. You see the whole command and click Allow or Deny.
+
+## Your figures
+
+The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures”, “Shop” and “Achievements”.
+
+<img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
+
+### On the desktop
+
+Turn on **Figure on the desktop** under “Figures”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
+
+- **Click:** pet it.
+- **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too.
+- **Drop a file on it:** add what should happen with it.
+- **Hold the mouse button:** lift it, carry it around and shake it.
+- **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When two are working, they play ball. You can turn off sounds and climbing.
 
 ## Good to know
 
-- **Updates:** Rally tells you about new versions. You can also check under “General → Check for updates”.
+- **Updates:** Rally tells you about new versions. You can also check on the “Updates” page.
 - **Widgets:** right-click the desktop → “Edit Widgets” → “Rally”.
 - **No icon?** Open Claude or Codex. Opening Rally a second time shows its window.
 - **Something not working?** “General → Report a problem” collects technical details without chats or project names.

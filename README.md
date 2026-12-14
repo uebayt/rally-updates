@@ -2,7 +2,9 @@
 
 **Deutsch** · [English](README.en.md)
 
-Menüleisten-App für den Mac: zeigt, was Claude Code, Codex und Modelle mit Ollama gerade tun, samt Nutzungslimits.
+Menüleisten-App für den Mac: zeigt, was Claude Code, Codex und Modelle mit Ollama gerade tun, samt Nutzungslimits. Aufträge gibst du direkt deiner Figur auf dem Schreibtisch.
+
+<img src="bilder/9-de.png" width="640" alt="Eine Katze mit Sonnenbrille auf dem Schreibtisch, in ihrer Sprechblase steht die Antwort von Claude. Daneben spielen Ente und Roboter Ball">
 
 **[⬇ Rally herunterladen](../../releases/latest)**
 
@@ -54,27 +56,46 @@ Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur.
 
 <img src="bilder/7-de.png" width="520" alt="Das aufgeklappte Menü mit drei Agenten, einem Ergebnis, Limits und Knöpfen">
 
-<sub>Das Bild zeigt schon die nächste Version. Was mit ✨ markiert ist, kommt mit ihr.</sub>
-
 - **Oben** siehst du, wer gerade arbeitet und wie weit er ist. Orange heißt: Der Agent wartet auf dich.
-- ✨ **Mehrere Agenten** teilen sich eine Kachel, und ihre Figuren werfen sich darin den Ball zu.
-- ✨ **Grün** ist das Ergebnis: was ein fertiger Agent gemacht hat und wie lange es gedauert hat. Ein Klick öffnet den Chat.
+- **Mehrere Agenten** teilen sich eine Kachel, und ihre Figuren werfen sich darin den Ball zu.
+- **Grün** ist das Ergebnis: was ein fertiger Agent gemacht hat und wie lange es gedauert hat. Ein Klick öffnet den Chat.
 - **Quelle:** Wähle, ob du nur Claude, nur Codex oder alle sehen willst.
 - **Limits:** Der Ring zeigt das 5-Stunden-Limit, „7 T“ das 7-Tage-Limit. Der Knopf daneben öffnet oder beendet das Programm.
 - **Glocke und Lautsprecher** schalten Mitteilungen und Ton ein oder aus.
-- ✨ **Nicht stören** hält für eine Stunde oder bis morgen alles still.
+- **Nicht stören** hält für eine Stunde oder bis morgen alles still.
+- **+ Auftrag** startet eine neue Aufgabe, das Zahnrad öffnet die Einstellungen.
 
-## Deine Figuren ✨
+## Aufträge geben
 
-Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren“.
+Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib einen Satz und drücke Enter. Claude oder Codex legt im gewählten Projekt los.
 
-<img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
+<img src="bilder/10-de.png" width="600" alt="Die Seite Aufträge mit einem neuen Auftrag, einer fertigen Antwort und einem wiederkehrenden Auftrag">
 
-<sub>Die Figuren kommen mit der nächsten Version. Rally meldet sich, sobald sie da ist.</sub>
+- **Später:** Ist dein Limit voll, startet der Auftrag, sobald es wieder frei ist.
+- **Wiederholen:** zum Beispiel jeden Montag um 9 Uhr. Rally muss dafür laufen.
+- **Antworten:** Hat Claude eine Frage, antwortest du gleich darunter.
+- **Darf:** Du bestimmst, ob der Agent Dateien im Projekt ändern oder sich nur umsehen darf.
+- **Freigaben:** Auf Wunsch fragt Claude Code im Menü um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen.
+
+## Deine Figuren
+
+Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren“, „Laden“ und „Erfolge“.
+
+<img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
+
+### Auf dem Schreibtisch
+
+Schalte unter „Figuren“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
+
+- **Klick:** streicheln.
+- **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort.
+- **Datei auf sie ziehen:** Schreib dazu, was damit passieren soll.
+- **Mit gedrückter Maus:** hochheben, herumtragen und schütteln.
+- **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Arbeiten zwei gleichzeitig, spielen sie Ball. Töne und Klettern kannst du ausschalten.
 
 ## Gut zu wissen
 
-- **Updates:** Rally meldet neue Versionen selbst. Nachsehen kannst du unter „Allgemein → Nach Updates suchen“.
+- **Updates:** Rally meldet neue Versionen selbst. Nachsehen kannst du auf der Seite „Updates“.
 - **Widgets:** Rechtsklick auf den Schreibtisch → „Widgets bearbeiten“ → „Rally“.
 - **Kein Symbol zu sehen?** Öffne Claude oder Codex. Öffnest du Rally noch einmal, erscheint das Fenster.
 - **Etwas klappt nicht?** Unter „Allgemein → Problem melden“ sammelt Rally technische Angaben ohne Chats und Projektnamen.
