@@ -52,12 +52,25 @@ Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur.
 
 ## Das Menü
 
-<img src="bilder/7-de.png" width="520" alt="Das aufgeklappte Menü mit zwei Agenten, Limits und Knöpfen">
+<img src="bilder/7-de.png" width="520" alt="Das aufgeklappte Menü mit drei Agenten, einem Ergebnis, Limits und Knöpfen">
+
+<sub>Das Bild zeigt schon die nächste Version. Was mit ✨ markiert ist, kommt mit ihr.</sub>
 
 - **Oben** siehst du, wer gerade arbeitet und wie weit er ist. Orange heißt: Der Agent wartet auf dich.
+- ✨ **Mehrere Agenten** teilen sich eine Kachel, und ihre Figuren werfen sich darin den Ball zu.
+- ✨ **Grün** ist das Ergebnis: was ein fertiger Agent gemacht hat und wie lange es gedauert hat. Ein Klick öffnet den Chat.
 - **Quelle:** Wähle, ob du nur Claude, nur Codex oder alle sehen willst.
 - **Limits:** Der Ring zeigt das 5-Stunden-Limit, „7 T“ das 7-Tage-Limit. Der Knopf daneben öffnet oder beendet das Programm.
 - **Glocke und Lautsprecher** schalten Mitteilungen und Ton ein oder aus.
+- ✨ **Nicht stören** hält für eine Stunde oder bis morgen alles still.
+
+## Deine Figuren ✨
+
+Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren“.
+
+<img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
+
+<sub>Die Figuren kommen mit der nächsten Version. Rally meldet sich, sobald sie da ist.</sub>
 
 ## Gut zu wissen
 

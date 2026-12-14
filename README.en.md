@@ -52,12 +52,25 @@ As soon as Claude or Codex is open, a small figure appears at the top right. Cli
 
 ## The menu
 
-<img src="bilder/7-en.png" width="520" alt="The opened menu with two agents, limits and buttons">
+<img src="bilder/7-en.png" width="520" alt="The opened menu with three agents, a result, limits and buttons">
+
+<sub>The picture already shows the next version. Anything marked ✨ arrives with it.</sub>
 
 - **At the top** you see who is working and how far along they are. Orange means the agent is waiting for you.
+- ✨ **Several agents** share one tile, and their figures toss a ball to each other in it.
+- ✨ **Green** is the result: what a finished agent did and how long it took. Click it to open the chat.
 - **Source:** show only Claude, only Codex or all of them.
 - **Limits:** the ring is the 5-hour limit, “7d” the 7-day limit. The button next to it opens or quits the app.
 - **Bell and speaker** turn notifications and sound on or off.
+- ✨ **Quiet time** silences everything for an hour or until tomorrow.
+
+## Your figures ✨
+
+The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures”.
+
+<img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, and the cat working, waiting, playing and sleeping">
+
+<sub>The figures arrive with the next version. Rally tells you as soon as it is out.</sub>
 
 ## Good to know
 
