@@ -83,11 +83,15 @@ Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen
 
 <img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
 
-### Winter-Missionen
+### Adventskalender, Winter-Missionen und Schnee
+
+Im Dezember hängt unter „Erfolge“ ein Adventskalender. Jeden Tag geht ein Türchen auf, mit Keksen oder etwas zum Anziehen, und am 24. wartet ein eigener Hut. Verpasste Türchen kannst du bis 6. Januar öffnen. Ist das heutige noch zu, erinnert dich Rally morgens und abends.
 
 Von Dezember bis Februar warten unter „Erfolge“ acht Missionen mit Keksen, Winterhüten und einem Schneemann als neuer Figur. Im Laden gibt es dazu Wintersachen. Was du hast, behältst du auch nach dem Winter.
 
-<img src="bilder/11-de.png" width="600" alt="Die Seite Erfolge mit acht Winter-Missionen und ihren Belohnungen">
+Auf Wunsch schneit es auf deinem Schreibtisch, hinter den Fenstern. Sind mehrere Figuren da, bewerfen sie sich mit Schneebällen. Den Schalter findest du unter den Missionen.
+
+<img src="bilder/11-de.png" width="600" alt="Die Seite Erfolge mit Adventskalender, acht Winter-Missionen und ihren Belohnungen">
 
 ### Auf dem Schreibtisch
 
@@ -97,7 +101,7 @@ Schalte unter „Figuren & Laden“ die **Figur auf dem Schreibtisch** ein. Sie 
 - **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort.
 - **Datei auf sie ziehen:** Schreib dazu, was damit passieren soll.
 - **Mit gedrückter Maus:** hochheben, herumtragen und schütteln.
-- **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Arbeiten zwei gleichzeitig, spielen sie Ball. Töne und Klettern kannst du ausschalten.
+- **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Ist etwas fertig, hüpft sie und sagt es dir in einer Sprechblase. Ein Klick darauf öffnet den Chat. Arbeiten zwei gleichzeitig, spielen sie Ball. Töne und Klettern kannst du ausschalten.
 
 ## Gut zu wissen
 

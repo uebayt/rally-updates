@@ -83,11 +83,15 @@ The figure in the menu bar is yours. Pick one, give it a name and collect hats t
 
 <img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
 
-### Winter missions
+### Advent calendar, winter missions and snow
+
+In December, an Advent calendar hangs under “Achievements”. One door opens each day, with cookies or something to wear, and a special hat waits on the 24th. You can open missed doors until January 6. If today’s door is still closed, Rally reminds you in the morning and evening.
 
 From December to February, eight missions wait under “Achievements”, with cookies, winter hats and a snowman as a new figure. The shop has winter clothes to match. Whatever you get is yours to keep after winter.
 
-<img src="bilder/11-en.png" width="600" alt="The Achievements page with eight winter missions and their rewards">
+If you like, it snows on your desktop, behind your windows. If there are several figures, they throw snowballs at each other. The switch is below the missions.
+
+<img src="bilder/11-en.png" width="600" alt="The Achievements page with the Advent calendar, eight winter missions and their rewards">
 
 ### On the desktop
 
@@ -97,7 +101,7 @@ Turn on **Figure on the desktop** under “Figures & Shop”. It walks along the
 - **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too.
 - **Drop a file on it:** add what should happen with it.
 - **Hold the mouse button:** lift it, carry it around and shake it.
-- **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When two are working, they play ball. You can turn off sounds and climbing.
+- **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When something is done, it hops and tells you in a speech bubble. Click the bubble to open the chat. When two are working, they play ball. You can turn off sounds and climbing.
 
 ## Good to know
 
