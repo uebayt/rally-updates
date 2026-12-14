@@ -75,7 +75,7 @@ In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press
 - **Repeat:** every Monday at 9, for example. Rally has to be running for this.
 - **Reply:** if Claude has a question, answer it right below.
 - **Allowed to:** you decide whether the agent may change files in the project or only look around.
-- **Approvals:** if you like, Claude Code asks for permission in the menu. You see the whole command and click Allow or Deny.
+- **Approvals:** if you like, Claude Code asks for permission in the menu. You see the whole command and click Allow or Deny. New tasks then start out set to “Ask first”.
 
 ## Your figures
 

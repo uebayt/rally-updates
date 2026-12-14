@@ -75,7 +75,7 @@ Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib ein
 - **Wiederholen:** zum Beispiel jeden Montag um 9 Uhr. Rally muss dafür laufen.
 - **Antworten:** Hat Claude eine Frage, antwortest du gleich darunter.
 - **Darf:** Du bestimmst, ob der Agent Dateien im Projekt ändern oder sich nur umsehen darf.
-- **Freigaben:** Auf Wunsch fragt Claude Code im Menü um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen.
+- **Freigaben:** Auf Wunsch fragt Claude Code im Menü um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen. Neue Aufträge stehen dann von Anfang an auf „Vorher fragen“.
 
 ## Deine Figuren
 
