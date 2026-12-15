@@ -59,7 +59,7 @@ As soon as Claude or Codex is open, a small figure appears at the top right. Cli
 - **At the top** you see who is working and how far along they are. Orange means the agent is waiting for you.
 - **Several agents** share one tile, and their figures toss a ball to each other in it.
 - **Green** is the result: what a finished agent did and how long it took. Click it to open the chat.
-- **Source:** show only Claude, only Codex or all of them.
+- **Open agents:** Rally notices by itself whether Claude, Codex or Ollama is open and shows only those.
 - **Limits:** the ring is the 5-hour limit, “7d” the 7-day limit. The button next to it opens or quits the app.
 - **Bell and speaker** turn notifications and sound on or off.
 - **Quiet time** silences everything for an hour or until tomorrow. With two automations in Shortcuts, Rally also goes quiet by itself while a Focus is on. The page “Notifications” shows how.
@@ -82,28 +82,47 @@ In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press
 
 ## Your figures
 
-The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. Every task that takes at least 30 seconds brings it closer to the next level; it grows a little and learns tricks such as a somersault. When things stay quiet for a while, it falls asleep. You find all of this in Rally under “Figures & Shop” and “Achievements”.
+The figure in the menu bar is yours. Pick one, give it a name and collect hats the longer you work together. Finished tasks earn you cookies: feed them to your figure or spend them in the shop on glasses, scarves and colors. Every task that takes at least 30 seconds brings it closer to the next level; it grows a little and learns tricks such as a somersault. When things stay quiet for a while, it falls asleep. Every project has its own pet with its own name, look and level. Hats, glasses, scarves and colors range from common to mythic, some only come from missions. You unlock new pets such as the fox, the dragon or the phoenix by leveling up. You find all of this in Rally in the “Pets” section.
 
 <img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
 
+Under “Pets”, your projects are at the top and the AI programs below. Claude has one pet for everything without a project: it's called “Claude Chat” while the Claude app is open and “Claude Code” when Claude Code works without a project. For ChatGPT it's “ChatGPT Chat” or “ChatGPT Codex”. Rally only sees which app is in front, never what you write. While you work on a project, only its pet is there.
+
+The level rises with every task, up to level 50. Every ten levels brings a new tier in the outfit colors, from common to mythic. Before each tier there's a trial: so many days worked together and so many daily missions done.
+
+<img src="bilder/12-en.png" width="600" alt="The Pets page: projects at the top, Claude Code, ChatGPT Chat and Ollama below, then the cat at level 12">
+
+Double-click your pet, then the controller, and it plays right on your desktop: Bug hunt in space, Cookie rain or Hurdle run. Every game has three hearts, power-ups and a special attack on B, and in December an Advent, winter or New Year's Eve edition. When your pet's task is done, the game ends by itself. They earn you up to ten cookies a day and two hats.
+
+<img src="bilder/13-en.png" width="640" alt="Three games: Bug hunt in space in the Advent edition, Cookie rain and Hurdle run in the New Year's Eve edition">
+
 ### Advent calendar, winter missions and snow
 
-In December, an Advent calendar hangs under “Achievements”. One door opens each day, with cookies or something to wear, and a special hat waits on the 24th. You can open missed doors until January 6. If today’s door is still closed, Rally reminds you in the morning and evening.
+Under “Missions” you get three new tasks every day with cookies, and five extra if you finish them all.
 
-From December to February, eight missions wait under “Achievements”, with cookies, winter hats and a snowman as a new figure. The shop has winter clothes to match. Whatever you get is yours to keep after winter.
+In December, an Advent calendar hangs under “Missions”. One door opens each day, with cookies or something to wear, and a special hat waits on the 24th. There are also four Advent missions, for example for a gingerbread man as a figure. You can open missed doors until January 6. If today’s door is still closed, Rally reminds you in the morning and evening.
 
-If you like, it snows on your desktop, behind your windows. If there are several figures, they throw snowballs at each other. The switch is below the missions.
+From December to February, eight tasks wait under “Missions”, with cookies, winter hats and a snowman as a new figure. The shop has winter clothes to match. Whatever you get is yours to keep after winter.
+
+If you like, it snows on your desktop, behind your windows. If there are several figures, they throw snowballs at each other. Turn it on or off under “Appearance” → “Background”.
 
 On New Year’s Eve there are fireworks behind your windows from 6 pm, and a hat for your figure.
 
-<img src="bilder/11-en.png" width="600" alt="The Achievements page with the Advent calendar, eight winter missions and their rewards">
+<img src="bilder/11-en.png" width="600" alt="The Missions page with the Advent calendar, eight winter missions and their rewards">
+
+### Widgets
+
+Rally comes with widgets for the desktop and Notification Center: your limits, running agents, this week's work time and your pet with name and level. Add them like any widget: right-click the desktop, then “Edit Widgets”.
+
+<img src="bilder/14-en.png" width="560" alt="Four widgets: Claude limit as a ring, limits and agents, work time today, agents with the cat Rally">
 
 ### On the desktop
 
-Turn on **Figure on the desktop** under “Figures & Shop”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
+Turn on **Figure on the desktop** under “Figures”. It walks along the bottom of the screen, even onto the second one, and waves when an agent needs you.
 
-- **One figure per project:** when several agents are working, every project gets its own figure with the project’s name. Claude and Codex share one if the project has the same name. Under “Figures & Shop” you can give every project its own look.
+- **One figure per project:** when several agents are working, every project gets its own figure with the project’s name. Claude and Codex share one if the project has the same name. Under “Figures” you set up each one. Its sign shows which agent is working.
 - **Click:** pet it.
+- **Double- or right-click:** a speech bubble opens with the name, level and what your pet is doing. Open the chat, give it a task, customize it, play with it or hide it until tomorrow. Bring it back by right-clicking the Rally icon in the menu bar.
 - **Double-click:** a speech bubble opens. Type what it should do; the answer shows up there, too. Double-click again or click elsewhere to close it.
 - **Drop a file on it:** add what should happen with it.
 - **Hold the mouse button:** lift it, carry it around, shake it and throw it.

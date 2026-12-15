@@ -59,7 +59,7 @@ Sobald Claude oder Codex geöffnet ist, erscheint oben rechts eine kleine Figur.
 - **Oben** siehst du, wer gerade arbeitet und wie weit er ist. Orange heißt: Der Agent wartet auf dich.
 - **Mehrere Agenten** teilen sich eine Kachel, und ihre Figuren werfen sich darin den Ball zu.
 - **Grün** ist das Ergebnis: was ein fertiger Agent gemacht hat und wie lange es gedauert hat. Ein Klick öffnet den Chat.
-- **Quelle:** Wähle, ob du nur Claude, nur Codex oder alle sehen willst.
+- **Offene Agenten:** Rally erkennt selbst, ob Claude, Codex oder Ollama offen ist, und zeigt nur die.
 - **Limits:** Der Ring zeigt das 5-Stunden-Limit, „7 T“ das 7-Tage-Limit. Der Knopf daneben öffnet oder beendet das Programm.
 - **Glocke und Lautsprecher** schalten Mitteilungen und Ton ein oder aus.
 - **Nicht stören** hält für eine Stunde oder bis morgen alles still. Mit zwei Automationen in Kurzbefehle wird Rally auch von selbst still, wenn am Mac ein Fokus an ist. Die Anleitung steht auf der Seite „Mitteilungen“.
@@ -82,28 +82,47 @@ Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib ein
 
 ## Deine Figuren
 
-Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Mit jeder Aufgabe, die mindestens 30 Sekunden dauert, kommt sie dem nächsten Level näher, wird ein Stück größer und lernt Tricks, zum Beispiel einen Salto. Ist es länger ruhig, schläft sie ein. Alles dazu steht in Rally unter „Figuren & Laden“ und „Erfolge“.
+Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen und sammle Hüte, je länger ihr zusammen arbeitet. Für erledigte Aufgaben bekommst du Kekse: zum Füttern oder für Brillen, Schals und Farben im Laden. Mit jeder Aufgabe, die mindestens 30 Sekunden dauert, kommt sie dem nächsten Level näher, wird ein Stück größer und lernt Tricks, zum Beispiel einen Salto. Ist es länger ruhig, schläft sie ein. Jedes Projekt hat sein eigenes Haustier mit eigenem Namen, Aussehen und Level. Hüte, Brillen, Schals und Farben gibt es von gewöhnlich bis mythisch, manche nur über Missionen. Neue Haustiere wie Fuchs, Drache oder Phönix schaltest du mit dem Level frei. Alles dazu steht in Rally im Bereich „Haustiere“.
 
 <img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
 
+Unter „Haustiere“ stehen oben deine Projekte, darunter die KI-Programme. Claude hat ein Haustier für alles ohne Projekt: Es heißt „Claude Chat“, solange die Claude-App offen ist, und „Claude Code“, wenn Claude Code ohne Projekt arbeitet. Bei ChatGPT heißt es „ChatGPT Chat“ oder „ChatGPT Codex“. Rally sieht dabei nur, welche App vorne ist, nie, was du schreibst. Arbeitest du an einem Projekt, steht nur dessen Haustier da.
+
+Das Level steigt mit jeder Aufgabe bis Level 50. Alle zehn Level kommt eine neue Stufe in den Farben der Outfits, von gewöhnlich bis mythisch. Vor jeder Stufe wartet eine Prüfung: so viele Tage zusammen gearbeitet und so viele Tagesmissionen geschafft.
+
+<img src="bilder/12-de.png" width="600" alt="Die Seite Haustiere: oben die Projekte, darunter Claude Code, ChatGPT Chat und Ollama, dann die Katze mit Level 12">
+
+Doppelklick auf dein Haustier, dann auf den Controller. Es spielt direkt auf deinem Schreibtisch Käferjagd im All, Keksregen oder Hürdenlauf. Jedes Spiel hat drei Herzen, Power-Ups und eine Spezialattacke auf B, im Dezember mit Advent-, Winter- oder Silvester-Edition. Wird die Aufgabe deines Haustiers fertig, hört das Spiel von selbst auf. Du gewinnst damit bis zu zehn Kekse am Tag und zwei Hüte.
+
+<img src="bilder/13-de.png" width="640" alt="Drei Spiele: Käferjagd im All in der Advent-Edition, Keksregen und Hürdenlauf in der Silvester-Edition">
+
 ### Adventskalender, Winter-Missionen und Schnee
 
-Im Dezember hängt unter „Erfolge“ ein Adventskalender. Jeden Tag geht ein Türchen auf, mit Keksen oder etwas zum Anziehen, und am 24. wartet ein eigener Hut. Verpasste Türchen kannst du bis 6. Januar öffnen. Ist das heutige noch zu, erinnert dich Rally morgens und abends.
+Unter „Missionen“ gibt es jeden Tag drei neue Aufgaben mit Keksen, und fünf extra, wenn du alle schaffst.
 
-Von Dezember bis Februar warten unter „Erfolge“ acht Missionen mit Keksen, Winterhüten und einem Schneemann als neuer Figur. Im Laden gibt es dazu Wintersachen. Was du hast, behältst du auch nach dem Winter.
+Im Dezember hängt unter „Missionen“ ein Adventskalender. Jeden Tag geht ein Türchen auf, mit Keksen oder etwas zum Anziehen, und am 24. wartet ein eigener Hut. Dazu gibt es vier Advents-Missionen, zum Beispiel für einen Lebkuchenmann als Figur. Verpasste Türchen kannst du bis 6. Januar öffnen. Ist das heutige noch zu, erinnert dich Rally morgens und abends.
 
-Auf Wunsch schneit es auf deinem Schreibtisch, hinter den Fenstern. Sind mehrere Figuren da, bewerfen sie sich mit Schneebällen. Den Schalter findest du unter den Missionen.
+Von Dezember bis Februar warten unter „Missionen“ acht Aufgaben mit Keksen, Winterhüten und einem Schneemann als neuer Figur. Im Laden gibt es dazu Wintersachen. Was du hast, behältst du auch nach dem Winter.
+
+Auf Wunsch schneit es auf deinem Schreibtisch, hinter den Fenstern. Sind mehrere Figuren da, bewerfen sie sich mit Schneebällen. Den Schalter findest du unter „Aussehen“ → „Hintergrund“.
 
 Zu Silvester gibt es ab 18 Uhr Feuerwerk hinter den Fenstern und einen Hut für deine Figur.
 
-<img src="bilder/11-de.png" width="600" alt="Die Seite Erfolge mit Adventskalender, acht Winter-Missionen und ihren Belohnungen">
+<img src="bilder/11-de.png" width="600" alt="Die Seite Missionen mit Adventskalender, acht Winter-Missionen und ihren Belohnungen">
+
+### Widgets
+
+Rally bringt Widgets für den Schreibtisch und die Mitteilungszentrale mit: deine Limits, die laufenden Agenten, die Arbeitszeit der Woche und dein Haustier mit Name und Level. Du fügst sie wie jedes Widget hinzu: Rechtsklick auf den Schreibtisch, dann „Widgets bearbeiten“.
+
+<img src="bilder/14-de.png" width="560" alt="Vier Widgets: Claude-Limit als Ring, Limits und Agenten, Arbeitszeit heute, Agenten mit der Katze Rally">
 
 ### Auf dem Schreibtisch
 
-Schalte unter „Figuren & Laden“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
+Schalte unter „Figuren“ die **Figur auf dem Schreibtisch** ein. Sie läuft unten am Bildschirm entlang, auch auf den zweiten, und winkt, wenn dich ein Agent braucht.
 
-- **Eine Figur pro Projekt:** Arbeiten mehrere Agenten, bekommt jedes Projekt seine eigene Figur mit dem Projektnamen. Claude und Codex teilen sich eine, wenn das Projekt gleich heißt. Unter „Figuren & Laden“ gibst du jedem Projekt seine eigene Gestalt.
+- **Eine Figur pro Projekt:** Arbeiten mehrere Agenten, bekommt jedes Projekt seine eigene Figur mit dem Projektnamen. Claude und Codex teilen sich eine, wenn das Projekt gleich heißt. Unter „Figuren“ stellst du jedes einzeln ein. Auf dem Schild siehst du, welcher Agent gerade arbeitet.
 - **Klick:** streicheln.
+- **Doppel- oder Rechtsklick:** Eine Sprechblase geht auf. Oben stehen Name, Level und was das Haustier gerade macht. Dort öffnest du den Chat, gibst einen Auftrag, passt es an, spielst mit ihm oder blendest es bis morgen aus. Zurück holst du es mit einem Rechtsklick auf das Rally-Symbol in der Menüleiste.
 - **Doppelklick:** Eine Sprechblase geht auf. Schreib hinein, was sie tun soll; dort kommt auch die Antwort. Ein zweiter Doppelklick oder ein Klick daneben schließt sie.
 - **Datei auf sie ziehen:** Schreib dazu, was damit passieren soll.
 - **Mit gedrückter Maus:** hochheben, herumtragen, schütteln und werfen.
