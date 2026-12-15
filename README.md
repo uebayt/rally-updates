@@ -86,11 +86,11 @@ Die Figur in der Menüleiste gehört dir. Such dir eine aus, gib ihr einen Namen
 
 <img src="bilder/8-de.png" width="600" alt="Sechs Figuren zur Auswahl, fünf Hüte zum Sammeln, Brillen, Schals und Farben aus dem Laden und die Katze beim Arbeiten, Warten, Spielen und Schlafen">
 
-Unter „Haustiere“ stehen oben deine Projekte, darunter die KI-Programme. Claude hat ein Haustier für alles ohne Projekt: Es heißt „Claude Chat“, solange die Claude-App offen ist, und „Claude Code“, wenn Claude Code ohne Projekt arbeitet. Bei ChatGPT heißt es „ChatGPT Chat“ oder „ChatGPT Codex“. Rally sieht dabei nur, welche App vorne ist, nie, was du schreibst. Arbeitest du an einem Projekt, steht nur dessen Haustier da.
+Unter „Haustiere“ stehen oben deine Projekte, darunter die KI-Programme Claude, ChatGPT und Ollama. Claude hat ein Haustier für alles ohne Projekt: Auf dem Schreibtisch heißt es „Claude Chat“, solange die Claude-App offen ist, und „Claude Code“, wenn Claude Code ohne Projekt arbeitet. Bei ChatGPT heißt es „ChatGPT Chat“ oder „ChatGPT Codex“. Rally sieht dabei nur, welche App vorne ist, nie, was du schreibst. Arbeitest du an einem Projekt, steht nur dessen Haustier da.
 
 Das Level steigt mit jeder Aufgabe bis Level 50. Alle zehn Level kommt eine neue Stufe in den Farben der Outfits, von gewöhnlich bis mythisch. Vor jeder Stufe wartet eine Prüfung: so viele Tage zusammen gearbeitet und so viele Tagesmissionen geschafft.
 
-<img src="bilder/12-de.png" width="600" alt="Die Seite Haustiere: oben die Projekte, darunter Claude Code, ChatGPT Chat und Ollama, dann die Katze mit Level 12">
+<img src="bilder/12-de.png" width="600" alt="Die Seite Haustiere: oben die Projekte, darunter Claude, ChatGPT und Ollama, dann die Katze mit Level 12">
 
 Doppelklick auf dein Haustier, dann auf den Controller. Es spielt direkt auf deinem Schreibtisch Käferjagd im All, Keksregen oder Hürdenlauf. Jedes Spiel hat drei Herzen, Power-Ups und eine Spezialattacke auf B, im Dezember mit Advent-, Winter- oder Silvester-Edition. Wird die Aufgabe deines Haustiers fertig, hört das Spiel von selbst auf. Du gewinnst damit bis zu zehn Kekse am Tag und zwei Hüte.
 

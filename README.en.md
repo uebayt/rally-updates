@@ -86,11 +86,11 @@ The figure in the menu bar is yours. Pick one, give it a name and collect hats t
 
 <img src="bilder/8-en.png" width="600" alt="Six figures to choose from, five hats to collect, glasses, scarves and colors from the shop, and the cat working, waiting, playing and sleeping">
 
-Under “Pets”, your projects are at the top and the AI programs below. Claude has one pet for everything without a project: it's called “Claude Chat” while the Claude app is open and “Claude Code” when Claude Code works without a project. For ChatGPT it's “ChatGPT Chat” or “ChatGPT Codex”. Rally only sees which app is in front, never what you write. While you work on a project, only its pet is there.
+Under “Pets”, your projects are at the top and the AI programs Claude, ChatGPT and Ollama below. Claude has one pet for everything without a project: on the desktop it's called “Claude Chat” while the Claude app is open and “Claude Code” when Claude Code works without a project. For ChatGPT it's “ChatGPT Chat” or “ChatGPT Codex”. Rally only sees which app is in front, never what you write. While you work on a project, only its pet is there.
 
 The level rises with every task, up to level 50. Every ten levels brings a new tier in the outfit colors, from common to mythic. Before each tier there's a trial: so many days worked together and so many daily missions done.
 
-<img src="bilder/12-en.png" width="600" alt="The Pets page: projects at the top, Claude Code, ChatGPT Chat and Ollama below, then the cat at level 12">
+<img src="bilder/12-en.png" width="600" alt="The Pets page: projects at the top, Claude, ChatGPT and Ollama below, then the cat at level 12">
 
 Double-click your pet, then the controller, and it plays right on your desktop: Bug hunt in space, Cookie rain or Hurdle run. Every game has three hearts, power-ups and a special attack on B, and in December an Advent, winter or New Year's Eve edition. When your pet's task is done, the game ends by itself. They earn you up to ten cookies a day and two hats.
 
