@@ -8,7 +8,7 @@ Menüleisten-App für den Mac: zeigt, was Claude Code, Codex und Modelle mit Oll
 
 **[⬇ Rally herunterladen](../../releases/latest)**
 
-Du brauchst einen Mac mit Apple-Chip (M1 oder neuer) und macOS 26 oder neuer. Welche Version du hast, steht im Apple-Menü → „Über diesen Mac“.
+Du brauchst macOS 14 (Sonoma) oder neuer. Rally läuft auf Macs mit Apple-Chip und auf Intel-Macs. Liquid Glass gibt es ab macOS 26, davor ist das Glas matt. Welche Version du hast, steht im Apple-Menü → „Über diesen Mac“.
 
 ## So installierst du Rally
 
@@ -75,6 +75,7 @@ Drücke in irgendeinem Programm **⌃⌥A** (Control, Option und A), schreib ein
 - **Später:** Ist dein Limit voll, startet der Auftrag, sobald es wieder frei ist.
 - **Wiederholen:** zum Beispiel jeden Montag um 9 Uhr. Rally muss dafür laufen.
 - **Antworten:** Hat Claude eine Frage, antwortest du gleich darunter.
+- **Chat:** Bei Claude und Codex wählst du einen neuen Chat oder machst in einem bestehenden weiter. Ist der Chat gerade offen, arbeitet der Auftrag in einer Kopie davon.
 - **Darf:** Du bestimmst, ob der Agent Dateien im Projekt ändern oder sich nur umsehen darf.
 - **Freigaben:** Auf Wunsch fragt Claude Code im Menü und über die Figur auf dem Schreibtisch um Erlaubnis. Du siehst den ganzen Befehl und klickst auf Erlauben oder Ablehnen. Neue Aufträge stehen dann von Anfang an auf „Vorher fragen“.
 
@@ -130,6 +131,24 @@ Schalte unter „Figuren“ die **Figur auf dem Schreibtisch** ein. Sie läuft u
 - **Erlauben oder Ablehnen:** Hast du Freigaben eingeschaltet, zeigt sie dir die Frage von Claude gleich in der Sprechblase.
 - **Limits:** Sie sagt Bescheid, wenn ein Limit knapp wird und wenn es wieder frei ist.
 - **Von selbst:** Sie klettert auf Fenster, jagt den Mauszeiger und schläft nachts. Ist etwas fertig, hüpft sie und sagt es dir in einer Sprechblase. Ein Klick darauf öffnet den Chat. Arbeiten zwei gleichzeitig, spielen sie Ball. Haben zwei nichts zu tun, besuchen sie sich. Töne und Klettern kannst du ausschalten.
+- **Fenster:** Wartet ein Agent, läuft sie zu seinem Fenster und winkt. Ist etwas fertig, klopft sie an. Sie schaut hinter Fenstern hervor, hängt an Kanten, klettert seitlich hoch und versteckt sich in der Notch. Schüttelst du ein Fenster, auf dem sie sitzt, fällt sie herunter. In Videocalls bleibt sie still.
+- **Fehler:** Endet eine Aufgabe von Claude Code mit einem fehlgeschlagenen Test oder Build, kratzt sie sich am Kopf und zeigt die Fehlerzeile. Ein Klick gibt den Fehler gleich als Auftrag in denselben Chat.
+- **Limit fast voll:** Bei 90 % des 5-Stunden-Limits meldet sie sich. Ein Klick lässt den Agenten aufschreiben, wo er steht, in die Datei AGENTS.md im Projekt. So kann später jeder Agent dort weitermachen. Das geht auch im Rechtsklick-Menü mit „Stand in AGENTS.md sichern“.
+- **Feierabend:** Ab 18 Uhr zeigt sie einmal am Tag einen kurzen Rückblick, wenn du mindestens 30 Minuten gearbeitet hast. Abschalten kannst du das unter „Figuren“, ansehen jederzeit im Rechtsklick-Menü.
+
+### Musik, Tanzfläche und Büro
+
+Läuft Musik, tanzen deine Haustiere und sind still. Ab zwei Tänzern geht eine Tanzfläche aus Glas mit Lichtershow und Discokugel auf, dort gibt es die wilden Moves. Bei Apple Music und Spotify steht über ihnen, welcher Song läuft, mit Cover. Beim ersten Mal fragt macOS, ob Rally die Musik-App fragen darf.
+
+Mit **Im echten Takt tanzen** hört Rally, wie laut die Bässe sind, und findet so den Takt, auch bei Musik im Browser. Aufgenommen wird nichts. macOS fragt dafür einmal um Erlaubnis. Das geht ab macOS 14.2.
+
+Arbeitet ein Haustier, setzt es sich an seinen Arbeitsplatz mit Bildschirm, bei Musik mit Kopfhörern. Arbeiten mehrere, sitzen sie zusammen an einem Glastisch. Claude und Codex im selben Projekt haben je einen eigenen Bildschirm. Wer arbeitet, tanzt nicht.
+
+Unter „Figuren“ legst du fest, wo Arbeitsplatz und Tanzfläche stehen: beim Haustier, links, rechts oder genau per Regler. Dort schaltest du auch Tanzen, Song-Anzeige und den echten Takt ein oder aus.
+
+### Telegram
+
+Unter „Telegram“ verbindest du Rally mit einem eigenen Bot. Er meldet, wenn etwas fertig ist, nimmt Aufträge an, und **/limits** zeigt deine Limits von Claude und Codex. Jedes Haustier kann auch einen eigenen Bot mit eigenem Chat bekommen. Die Befehle stehen im Menü hinter **/**.
 
 ## Gut zu wissen
 
