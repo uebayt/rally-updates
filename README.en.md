@@ -8,7 +8,7 @@ Menu bar app for the Mac: shows what Claude Code, Codex and Ollama models are do
 
 **[⬇ Download Rally](../../releases/latest)**
 
-You need a Mac with Apple silicon (M1 or newer) and macOS 26 or newer. Check your version in the Apple menu → “About This Mac”.
+You need macOS 14 (Sonoma) or newer. Rally runs on Macs with Apple silicon and on Intel Macs. Liquid Glass needs macOS 26; before that the glass is matte. Check your version in the Apple menu → “About This Mac”.
 
 ## How to install Rally
 
@@ -75,6 +75,7 @@ In any app, press **⌃⌥A** (Control, Option and A), type a sentence and press
 - **Later:** if your limit is used up, the task starts as soon as it is free again.
 - **Repeat:** every Monday at 9, for example. Rally has to be running for this.
 - **Reply:** if Claude has a question, answer it right below.
+- **Chat:** with Claude and Codex you pick a new chat or continue an existing one. If that chat is open right now, the task works in a copy of it.
 - **Allowed to:** you decide whether the agent may change files in the project or only look around.
 - **Approvals:** if you like, Claude Code asks for permission in the menu and through the figure on the desktop. You see the whole command and click Allow or Deny. New tasks then start out set to “Ask first”.
 
@@ -130,6 +131,24 @@ Turn on **Figure on the desktop** under “Figures”. It walks along the bottom
 - **Allow or Deny:** if approvals are on, it shows Claude’s question right in its speech bubble.
 - **Limits:** it tells you when a limit is running low and when it is free again.
 - **On its own:** it climbs on windows, chases the mouse pointer and sleeps at night. When something is done, it hops and tells you in a speech bubble. Click the bubble to open the chat. When two are working, they play ball. When two have nothing to do, they visit each other. You can turn off sounds and climbing.
+- **Windows:** when an agent is waiting, it walks to its window and waves. When something is done, it knocks. It peeks out from behind windows, hangs on edges, climbs up the sides and hides in the notch. Shake a window it sits on and it falls off. During video calls it stays quiet.
+- **Errors:** when a Claude Code task ends with a failed test or build, it scratches its head and shows the error line. One click sends the error as a task to the same chat.
+- **Limit almost used up:** at 90 % of the 5-hour limit it speaks up. One click has the agent write down where it stands, in the AGENTS.md file in the project, so any agent can pick up from there later. The right-click menu has this too: “Save state to AGENTS.md”.
+- **End of the day:** from 6 pm it shows a short recap once a day if you worked at least 30 minutes. Turn it off under “Figures”, or open it any time from the right-click menu.
+
+### Music, dance floor and office
+
+When music plays, your pets dance and stay quiet. With two or more dancers a glass dance floor with a light show and a disco ball appears, where the wild moves happen. With Apple Music and Spotify, the current song and its cover show above them. The first time, macOS asks whether Rally may ask the music app.
+
+With **Dance to the real beat**, Rally listens to how loud the bass is and finds the beat, even for music in the browser. Nothing is recorded. macOS asks for permission once. This needs macOS 14.2.
+
+When a pet is working, it sits at its workspace with a screen, wearing headphones if music is on. When several are working, they sit together at a glass desk. Claude and Codex in the same project each get their own screen. Whoever works doesn’t dance.
+
+Under “Figures” you choose where the workspace and dance floor go: next to the pet, left, right or exactly with a slider. There you also turn dancing, the song display and the real beat on or off.
+
+### Telegram
+
+Under “Telegram” you connect Rally to your own bot. It tells you when something is done, takes tasks, and **/limits** shows your Claude and Codex limits. Every pet can also get its own bot with its own chat. The commands are in the menu behind **/**.
 
 ## Good to know
 
